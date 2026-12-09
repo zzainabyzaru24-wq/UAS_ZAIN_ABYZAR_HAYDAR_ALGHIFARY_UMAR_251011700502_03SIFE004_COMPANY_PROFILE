@@ -1,0 +1,11 @@
+*
+!.gitignore
+
+!artikel/
+!artikel/**
+
+!galeri/
+!galeri/**
+
+!profil/
+!profil/**
